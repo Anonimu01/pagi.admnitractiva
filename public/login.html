@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -58,11 +59,14 @@ background:#16a34a;
 </div>
 
 <script>
+
 const API = location.hostname.includes("render.com")
 ? location.origin + "/api"
-: "pagiadmnitractiva-production.up.railway.app";
+: "https://pagiadmnitractiva-production.up.railway.app/api";
+
 
 async function login(){
+
 const email=document.getElementById("email").value;
 const password=document.getElementById("pass").value;
 
@@ -80,8 +84,12 @@ location.href="admin.html";
 }else{
 document.getElementById("msg").innerText=data.msg||"Error login";
 }
+
 }
+
 </script>
 
 </body>
 </html>
+
+
