@@ -1614,6 +1614,12 @@ async function syncMongoUsersToZoho() {
   }
 }
 
+/* Alias de compatibilidad: las rutas y el temporizador CORE usan este nombre. */
+/* Reutiliza la rutina MongoDB -> Zoho existente y su bloqueo anti-solapamiento. */
+async function syncCoreUsersToLocalAndZoho() {
+  return syncMongoUsersToZoho();
+}
+
 /* ======================================================
    SINGLE USER
 ====================================================== */
